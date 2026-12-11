@@ -35,6 +35,21 @@ Software Engineering student from Rio de Janeiro, Brazil, building my path towar
 
 ---
 
+---
+
+### 📊 My GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bernardhs369-tech&show_icons=true&theme=radical&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bernardhs369-tech&layout=compact&theme=radical" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=bernardhs369-tech&theme=radical" alt="GitHub streak" />
+</p>
+
+---
+
 ### 📫 Find Me
 
 - LinkedIn: [Bernardo Lima Turques](https://www.linkedin.com/in/bernardo-lima-turques-522587362/)
