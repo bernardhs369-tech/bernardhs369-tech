@@ -35,11 +35,12 @@ Software Engineering student from Rio de Janeiro, Brazil, building my path towar
 
 ---
 
-### 📊 GitHub Stats
+## Tech
 
-![GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=bernardhs369-tech&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bernardhs369-tech&layout=compact)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
