@@ -14,7 +14,7 @@ Software Engineering student from Rio de Janeiro, Brazil, building my path towar
 | Repository | What's inside |
 |---|---|
 | [java-study](https://github.com/bernardhs369-tech/java-study) | Java fundamentals: loops, `Scanner` input, control structures, and small programs such as a school report system and a password validator |
-| [java-oop](https://github.com/bernardhs369-tech/java-oop) | Object-oriented programming exercises: encapsulation, constructors, methods with business rules, and input validation |
+| [java-oop](https://github.com/bernardhs369-tech/java-oop) | Object-oriented programming exercises: encapsulation, constructors, inheritance, methods with business rules, and input validation |
 
 ---
 
@@ -32,12 +32,6 @@ Software Engineering student from Rio de Janeiro, Brazil, building my path towar
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📊 GitHub
-
-![Followers](https://img.shields.io/github/followers/bernardhs369-tech?style=for-the-badge&logo=github&logoColor=white&color=181717)
 
 ---
 
