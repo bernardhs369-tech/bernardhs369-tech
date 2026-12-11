@@ -35,12 +35,15 @@ Software Engineering student from Rio de Janeiro, Brazil, building my path towar
 
 ---
 
-## Tech
+## 📊 GitHub Stats
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Profile details](./profile-summary-card-output/github_dark/0-profile-details.svg)
+
+![Top languages](./profile-summary-card-output/github_dark/1-repos-per-language.svg)
+![Most commit language](./profile-summary-card-output/github_dark/2-most-commit-language.svg)
+
+![Stats](./profile-summary-card-output/github_dark/3-stats.svg)
+![Productive time](./profile-summary-card-output/github_dark/4-productive-time.svg)
 
 ---
 
